@@ -1,0 +1,10 @@
+# Protect environment and local secret config files from direct HTTP access
+<FilesMatch "^(\.env(\..*)?|composer\.(json|lock)|mail\.local\.php|security\.key\.php)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>

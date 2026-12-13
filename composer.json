@@ -1,0 +1,13 @@
+{
+    "name": "verdant/hrms",
+    "description": "Verdant HRMS - Advanced Attendance, Payroll & Employee Management System",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "dompdf/dompdf": "^3.1",
+        "phpmailer/phpmailer": "^7.5"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

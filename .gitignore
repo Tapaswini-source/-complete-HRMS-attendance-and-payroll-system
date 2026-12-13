@@ -1,0 +1,17 @@
+# Environment & Sensitive Configuration
+.env
+.env.*
+!.env.example
+config/mail.local.php
+config/security.key.php
+
+# Dependencies & Logs
+/vendor/
+*.log
+/database/backups/*.sql
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
